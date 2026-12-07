@@ -1,0 +1,21 @@
+# Playbook Studio – novità delle versioni
+
+
+## 1.0.1 — 7 dicembre 2026
+
+- Tracce: i vertici e la fine non si agganciano più ai giocatori né alle altre tracce, così puoi metterli esattamente dove vuoi. Solo l'inizio si aggancia al giocatore (tieni premuto Alt per lasciarlo libero).
+- Flip e blocco del fuorigioco: i cornerback "C" della difesa non vengono più scambiati per il Centro.
+
+## 1.0.0 — 2 dicembre 2026
+
+Prima versione pubblica.
+
+- Playbook per Tackle 11, 9 Men, 8 Men, 7 Men, Flag e Canadian, con campo e formazioni adatti a ogni lega
+- Campo in scala con yard line, hash mark e numeri; red zone e coming out
+- Giocatori, tracce dritte e curve (continue, tratteggiate, zig-zag; frecce e blocchi), testi, tabelle, immagini e logo del playbook
+- Formazioni pronte e template di pagina
+- Flip orizzontale e verticale, copia/incolla/duplica, annulla/ripeti
+- Guide magnetiche di allineamento e blocco del fuorigioco
+- Esportazione in PDF
+- Interfaccia in italiano, inglese, francese, spagnolo e tedesco
+- Aggiornamenti automatici su Windows e Mac
