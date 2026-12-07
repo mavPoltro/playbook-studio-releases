@@ -1,6 +1,5 @@
 # Playbook Studio – novità delle versioni
 
-
 ## 1.0.1 — 7 dicembre 2026
 
 - Tracce: i vertici e la fine non si agganciano più ai giocatori né alle altre tracce, così puoi metterli esattamente dove vuoi. Solo l'inizio si aggancia al giocatore (tieni premuto Alt per lasciarlo libero).
