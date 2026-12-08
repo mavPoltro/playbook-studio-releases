@@ -1,5 +1,10 @@
 # Playbook Studio – novità delle versioni
 
+## 1.0.3 — 8 dicembre 2026
+
+- Mac: la versione 1.0.2 si presentava come 1.0.1 e riproponeva sempre lo stesso aggiornamento. Corretto.
+- Mac: il controllo degli aggiornamenti funziona anche senza Python installato (certificati di sicurezza inclusi nell'app).
+
 ## 1.0.2 — 8 dicembre 2026
 
 - Mac: il controllo degli aggiornamenti diceva "non sei connesso a internet" anche con la connessione attiva. Ora funziona (certificati di sicurezza inclusi nell'app).
