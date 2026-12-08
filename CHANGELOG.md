@@ -1,5 +1,10 @@
 # Playbook Studio – novità delle versioni
 
+## 1.0.2 — 8 dicembre 2026
+
+- Mac: il controllo degli aggiornamenti diceva "non sei connesso a internet" anche con la connessione attiva. Ora funziona (certificati di sicurezza inclusi nell'app).
+- Se il controllo degli aggiornamenti non riesce, il messaggio mostra il motivo preciso.
+
 ## 1.0.1 — 7 dicembre 2026
 
 - Tracce: i vertici e la fine non si agganciano più ai giocatori né alle altre tracce, così puoi metterli esattamente dove vuoi. Solo l'inizio si aggancia al giocatore (tieni premuto Alt per lasciarlo libero).
