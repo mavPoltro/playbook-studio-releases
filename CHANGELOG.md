@@ -1,5 +1,16 @@
 # Playbook Studio – novità delle versioni
 
+## 1.0.4 — 15 dicembre 2026
+
+- Nuovo strumento Forme: rettangoli (anche con angoli arrotondati) ed ellissi/cerchi, con colore e trasparenza dello sfondo, spessore, stile (continuo, tratteggiato, punteggiato) e colore del bordo. Maiusc mentre disegni = quadrato / cerchio.
+- Spostamento fine con le frecce della tastiera: 1 px per freccia (Maiusc + freccia = 10 px), per qualunque elemento selezionato, senza calamita.
+- Tracce: non sono più legate ai giocatori. Spostando un giocatore la traccia resta dov'è.
+- Colori: colori rapidi accanto a ogni selettore (testi, sfondi, bordi, tracce, campo, giocatori); la tinta si cambia anche partendo dal nero; i giocatori "solo lettera" hanno il loro colore.
+- Testo: interlinea in pixel (Auto = 1,2 volte la dimensione), nuovo pulsante "Altezza al testo" e riquadro riducibile fino al testo anche con caratteri piccoli.
+- Tabelle solo grafiche (righe, colonne, bordo, sfondo): il testo si scrive con le caselle di testo. Nei file esistenti il testo delle celle diventa automaticamente caselle di testo, senza perdere nulla.
+- Zig-zag più fitto.
+- Pannello delle proprietà: colori e campi allineati e senza sovrapposizioni anche con lo zoom di Windows al 150%.
+
 ## 1.0.3 — 8 dicembre 2026
 
 - Mac: la versione 1.0.2 si presentava come 1.0.1 e riproponeva sempre lo stesso aggiornamento. Corretto.
